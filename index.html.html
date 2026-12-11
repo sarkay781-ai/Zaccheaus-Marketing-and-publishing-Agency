@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zaccheaus Marketing & Publishing Agency</title>
+<meta name="claude:search" content="Website for Zaccheaus Marketing & Publishing Agency, a book publishing and book marketing agency for authors. Visitors read about services (publishing, marketing, beta reading, editing, formatting, cover design, proofreading), take a short seven-question book check, and contact the agency by WhatsApp or email. Deep indigo and gold design, similar to a boutique publishing house site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#faf7f2;--card:#fff;--ink:#1d1840;--mute:#5b5878;--pri:#2b1b6e;--pri2:#4a2fc0;--gold:#e5a823;--teal:#0fa58c;--line:#e7e1f3;--hero:linear-gradient(135deg,#1a0f4d,#3b1f9e 60%,#6a2fc0);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#120d2b;--card:#1d1642;--ink:#f3efff;--mute:#b8b0dc;--line:#33295f}}
+:root[data-theme="dark"]{--bg:#120d2b;--card:#1d1642;--ink:#f3efff;--mute:#b8b0dc;--line:#33295f}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+h1,h2,h3,.btn,nav a,.tag{font-family:'Trebuchet MS','Segoe UI',Arial,sans-serif}
+p,li{font-family:'Segoe UI',Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:#1a0f4dee;backdrop-filter:blur(8px);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;font-family:'Trebuchet MS',Arial,sans-serif}
+.brand small{display:block;font-size:10px;letter-spacing:2px;color:var(--gold);font-weight:600}
+nav{display:flex;gap:18px;align-items:center}
+nav a{font-size:14px;opacity:.9}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15px;border:2px solid transparent;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.gold{background:var(--gold);color:#1d1840}
+.wa{background:#25d366;color:#fff}
+.ghost{border-color:#fff8;color:#fff}
+.hero{background:var(--hero);color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(#e5a82355,transparent 70%)}
+.tag{display:inline-block;background:#ffffff1f;border:1px solid #ffffff44;padding:6px 14px;border-radius:999px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.1;margin:18px 0}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero p{max-width:620px;font-size:18px;opacity:.92}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.chips a{background:#ffffff18;border:1px solid #ffffff40;color:#fff;padding:9px 16px;border-radius:999px;font-size:14px;font-family:'Trebuchet MS',Arial,sans-serif;transition:.2s}
+.chips a:hover{background:var(--gold);color:#1d1840}
+.chips a.main{background:var(--gold);color:#1d1840;font-weight:700}
+section{padding:68px 0}
+.eyebrow{color:var(--pri2);font-weight:700;letter-spacing:2px;font-size:12px;text-transform:uppercase;font-family:'Trebuchet MS',Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .eyebrow{color:var(--gold)}}
+h2{font-size:clamp(26px,4vw,38px);margin:8px 0 12px;line-height:1.2}
+.lead{color:var(--mute);max-width:680px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #2b1b6e22}
+.card h3{margin:10px 0 6px;font-size:20px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,var(--pri2),var(--teal));color:#fff}
+.card.big{background:var(--hero);color:#fff;border:0}
+.card.big p{color:#ffffffcc}
+.card.big .ico{background:var(--gold)}
+.badge{float:right;background:var(--gold);color:#1d1840;font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;font-family:'Trebuchet MS',Arial,sans-serif}
+.alt{background:linear-gradient(180deg,#2b1b6e0d,#0fa58c0d)}
+.steps{list-style:none;padding:0;margin:26px 0 0;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:14px;padding:16px 18px 16px 60px;margin-bottom:12px;position:relative;color:var(--mute)}
+.steps li:before{content:counter(s);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--pri2);color:#fff;display:grid;place-items:center;font-weight:700}
+.steps b{color:var(--ink)}
+.q{max-width:760px;margin:28px auto 0}
+.qi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:12px}
+.qi p{margin:0 0 12px;font-weight:600}
+.opts{display:flex;gap:10px}
+.opts button{flex:1;padding:11px;border-radius:12px;border:2px solid var(--line);background:transparent;color:var(--ink);font-size:15px;cursor:pointer;font-family:inherit}
+.opts button.on{background:var(--pri2);border-color:var(--pri2);color:#fff}
+.prog{font-family:'Trebuchet MS',Arial,sans-serif;text-align:center;font-weight:700;color:var(--pri2);margin:8px 0 16px}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--teal));transition:.3s}
+#res{display:none;margin-top:20px;background:var(--hero);color:#fff;border-radius:18px;padding:26px}
+#res h3{margin:0 0 8px;color:var(--gold)}
+.contact{background:var(--hero);color:#fff;text-align:center}
+.contact .lead{color:#ffffffcc;margin:auto}
+.contact .cta{justify-content:center}
+.explore{list-style:none;padding:0;margin:0}
+.explore li{margin:8px 0}
+footer{background:#120a35;color:#cfc8ee;padding:44px 0 26px;font-family:'Segoe UI',Arial,sans-serif;font-size:14px}
+footer h4{color:var(--gold);margin:0 0 10px;font-family:'Trebuchet MS',Arial,sans-serif}
+footer a:hover{color:var(--gold)}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+.copy{border-top:1px solid #ffffff22;margin-top:28px;padding-top:16px;text-align:center}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;background:#25d366;color:#fff;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:28px;box-shadow:0 8px 20px #0005}
+nav a.act{color:var(--gold);border-bottom:2px solid var(--gold)}
+a.card{display:block}
+.js .view{display:none;min-height:70vh}
+.js .view.on{display:block;animation:up .6s both}
+@media(max-width:1000px){header .wrap{flex-wrap:wrap;height:auto;padding-top:8px;padding-bottom:6px}nav{width:100%;overflow-x:auto;white-space:nowrap;gap:16px;padding-bottom:6px}}
+.mq{background:var(--gold);color:#1d1840;overflow:hidden;white-space:nowrap;padding:13px 0;font-family:'Trebuchet MS',Arial,sans-serif;font-weight:700;letter-spacing:1px}
+.mq>div{display:inline-block;animation:mq 28s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes up{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes shine{to{background-position:200% center}}
+.hero .wrap>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .wrap>:nth-child(2){animation-delay:.15s}.hero .wrap>:nth-child(3){animation-delay:.3s}.hero .wrap>:nth-child(4){animation-delay:.45s}.hero .wrap>:nth-child(5){animation-delay:.6s}.hero .wrap>:nth-child(6){animation-delay:.75s}
+.hero h1 em{background:linear-gradient(90deg,#e5a823,#fff1b8,#e5a823);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 4s linear infinite}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.done{transition:.2s}
+.pk ul{padding-left:20px;margin:14px 0 20px;color:var(--mute)}
+.pk li{margin:6px 0}
+.pk.best{border:2px solid var(--gold);box-shadow:0 14px 34px #e5a82333}
+.fab{animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #25d366aa}70%{box-shadow:0 0 0 18px #25d36600}100%{box-shadow:0 0 0 0 #25d36600}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a href="#top" class="brand">
+<svg width="44" height="44" viewBox="0 0 64 64" aria-label="Zaccheaus logo"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6c548"/><stop offset="1" stop-color="#e58a23"/></linearGradient></defs><circle cx="32" cy="32" r="30" fill="#2b1b6e" stroke="url(#g)" stroke-width="3"/><path d="M10 38c8-4 15-4 22 2 7-6 14-6 22-2v10c-8-4-15-4-22 2-7-6-14-6-22-2z" fill="#fff"/><path d="M32 40v10" stroke="#2b1b6e" stroke-width="2"/><path d="M20 14h24l-16 17h16" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="16" r="3" fill="#0fa58c"/></svg>
+<span>Zaccheaus<small>MARKETING &amp; PUBLISHING</small></span></a>
+<nav><a href="#home">Home</a><a href="#authors">About the Author</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#check">Book Check</a><a href="#contact">Contact</a><a class="btn wa" style="padding:9px 18px" href="https://wa.me/2347038636077?text=Hello%20Zaccheaus%20Agency%2C%20I%20would%20like%20to%20ask%20about%20my%20book." target="_blank" rel="noopener">WhatsApp</a></nav>
+</div></header>
+
+<div class="view" data-v="home"><div class="hero" id="top"><div class="wrap">
+<span class="tag">Book Marketing &amp; Publishing Agency</span>
+<h1>Your book deserves to be <em>published well</em> and <em>found by readers.</em></h1>
+<p>Zaccheaus Marketing &amp; Publishing Agency helps authors publish their books professionally and market them to the right readers, from manuscript to bestseller shelf.</p>
+<div class="cta"><a class="btn gold" href="#services">Explore Our Services</a><a class="btn wa" href="https://wa.me/2347038636077?text=Hello%20Zaccheaus%20Agency%2C%20I%20would%20like%20to%20publish%20my%20book." target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+<p style="font-size:14px;margin:18px 0 8px;opacity:.8">Tap a service to see it:</p>
+<div class="chips">
+<a class="main" href="#publishing">Publishing</a><a class="main" href="#marketing">Marketing</a><a href="#beta">Beta Reading</a><a href="#editing">Book Editing</a><a href="#formatting">Book Formatting</a><a href="#cover">Cover Design</a><a href="#proofreading">Proofreading</a>
+</div>
+</div></div>
+
+<div class="mq"><div><span>Publishing ✦ Marketing ✦ Beta Reading ✦ Book Editing ✦ Book Formatting ✦ Cover Design ✦ Proofreading ✦ </span><span>Publishing ✦ Marketing ✦ Beta Reading ✦ Book Editing ✦ Book Formatting ✦ Cover Design ✦ Proofreading ✦ </span></div></div>
+
+<section><div class="wrap">
+<span class="eyebrow">Welcome</span>
+<h2>Everything you need to publish and market your book</h2>
+<p class="lead">Explore our pages to learn more about the process, our services and our packages.</p>
+<div class="grid">
+<a class="card" href="#authors"><div class="ico">✍️</div><h3>About the Author</h3><p>What an author needs and what to do next.</p></a>
+<a class="card" href="#services"><div class="ico">📚</div><h3>Services</h3><p>Publishing, marketing, editing, design and more.</p></a>
+<a class="card" href="#packages"><div class="ico">🎁</div><h3>Packages</h3><p>Pick the bundle that fits your book.</p></a>
+<a class="card" href="#check"><div class="ico">✅</div><h3>Book Check</h3><p>Answer questions to see if your book is ready.</p></a>
+</div></div></section>
+</div>
+<div class="view" data-v="authors">
+<section class="alt" id="authors"><div class="wrap">
+<span class="eyebrow">About the Author</span>
+<h2>Every great book starts with a determined author</h2>
+<p class="lead">You are the heart of your book. Writing it is a huge achievement, but turning it into a published book that sells takes a clear process. This is what an author needs, and what you need to do.</p>
+<div class="grid">
+<div class="card"><div class="ico">🎯</div><h3>What the author needs</h3><p>A finished manuscript, a clear goal for the book, honest feedback, a professional cover and interior, a strong book description, and a plan to reach readers.</p></div>
+<div class="card"><div class="ico">✅</div><h3>What the author needs to do</h3><p>Finish and revise your draft, get beta reader feedback, edit and proofread, format the book, design the cover, publish, and then market it consistently.</p></div>
+<div class="card"><div class="ico">🤝</div><h3>How we help</h3><p>You focus on your story. We handle the professional work, from editing to publishing to marketing, and keep you informed at every step.</p></div>
+</div>
+<ol class="steps">
+<li><b>Tell us about your book.</b> Message us on WhatsApp or email with your goal.</li>
+<li><b>Get a clear quote.</b> We send the scope, price and delivery time in writing.</li>
+<li><b>We do the work.</b> Editing, design, formatting, publishing and marketing as agreed.</li>
+<li><b>You review and launch.</b> Approve the final files and watch your book go live.</li>
+</ol>
+</div></section>
+
+</div><div class="view" data-v="services">
+<section id="services"><div class="wrap">
+<span class="eyebrow">Our Services</span>
+<h2>Everything your book needs</h2>
+<p class="lead">Our core focus is publishing and marketing your book. Every other service supports that goal.</p>
+<div class="grid">
+<div class="card big" id="publishing"><span class="badge">Main Service</span><div class="ico">📚</div><h3>Book Publishing</h3><p>We take your finished manuscript all the way to a live, professional book on Amazon KDP and other platforms, with correct setup, metadata and final checks.</p></div>
+<div class="card big" id="marketing"><span class="badge">Main Service</span><div class="ico">📣</div><h3>Book Marketing</h3><p>Listing and description rewrite, categories and keywords, launch planning and reader targeting, so your book reaches the people who will love it.</p></div>
+<div class="card" id="beta"><div class="ico">👓</div><h3>Beta Reading</h3><p>Honest reader feedback on pacing, plot and characters before you edit or publish.</p></div>
+<div class="card" id="editing"><div class="ico">✍️</div><h3>Book Editing</h3><p>Developmental and line editing that strengthens your story or message while keeping your voice.</p></div>
+<div class="card" id="formatting"><div class="ico">📐</div><h3>Book Formatting</h3><p>Clean eBook and print interiors that meet Amazon KDP requirements.</p></div>
+<div class="card" id="cover"><div class="ico">🎨</div><h3>Cover Design</h3><p>Eye-catching covers that signal your genre clearly and stand out at thumbnail size.</p></div>
+<div class="card" id="proofreading"><div class="ico">🔍</div><h3>Proofreading</h3><p>A careful final pass for grammar, punctuation and consistency before readers see your book.</p></div>
+</div>
+</div></section>
+
+</div><div class="view" data-v="packages">
+<section class="alt" id="packages"><div class="wrap">
+<span class="eyebrow">Packages</span>
+<h2>Choose the package that fits your book</h2>
+<p class="lead">Every package is quoted clearly in writing after you tell us about your book. Message us for the price.</p>
+<div class="grid">
+<div class="card pk"><h3>Polish Package</h3><p>For authors with a finished draft.</p><ul><li>Beta reading</li><li>Book editing</li><li>Proofreading</li></ul><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/2347038636077?text=Hello%2C%20I%20am%20interested%20in%20the%20Polish%20Package.">Get a quote</a></div>
+<div class="card pk best"><span class="badge">Most Popular</span><h3>Publish Package</h3><p>Get your book ready and live.</p><ul><li>Book formatting</li><li>Cover design</li><li>Book publishing and upload</li></ul><a class="btn gold" target="_blank" rel="noopener" href="https://wa.me/2347038636077?text=Hello%2C%20I%20am%20interested%20in%20the%20Publish%20Package.">Get a quote</a></div>
+<div class="card pk"><h3>Complete Package</h3><p>From manuscript to marketed book.</p><ul><li>Everything in Polish and Publish</li><li>Book marketing and launch plan</li><li>Listing, categories and keywords</li></ul><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/2347038636077?text=Hello%2C%20I%20am%20interested%20in%20the%20Complete%20Package.">Get a quote</a></div>
+</div>
+</div></section>
+
+</div><div class="view" data-v="check">
+<section id="check"><div class="wrap">
+<div style="text-align:center"><span class="eyebrow">Quick Book Check</span>
+<h2>Is your book ready to be found?</h2>
+<p class="lead" style="margin:auto">Seven questions below. Answer any 4 or more to see your result.</p></div>
+<div class="q" id="quiz"></div>
+<div class="q"><div class="prog" id="prog">0 of 4 required answered</div><div class="bar"><i id="bar"></i></div>
+<div id="res"></div></div>
+</div></section>
+
+</div><div class="view" data-v="contact">
+<section class="contact" id="contact"><div class="wrap">
+<span class="tag">Contact Us</span>
+<h2 style="margin-top:14px">Ready to publish and market your book?</h2>
+<p class="lead">Send us a message and we will respond with a clear plan for your book.</p>
+<div class="cta"><a class="btn wa" href="https://wa.me/2347038636077?text=Hello%20Zaccheaus%20Agency%2C%20I%20would%20like%20to%20ask%20about%20my%20book." target="_blank" rel="noopener">WhatsApp: +234 703 863 6077</a><a class="btn gold" href="mailto:zaccheauspublishing@gmail.com">zaccheauspublishing@gmail.com</a></div>
+</div></section>
+
+</div>
+<footer><div class="wrap"><div class="fg">
+<div><h4>Zaccheaus Marketing &amp; Publishing Agency</h4><p>Professional book publishing and marketing for authors.</p></div>
+<div><h4>Explore</h4><ul class="explore"><li><a href="#top">Home</a></li><li><a href="#authors">About the Author</a></li><li><a href="#services">Services</a></li><li><a href="#packages">Packages</a></li><li><a href="#check">Book Check</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div><h4>Contact</h4><ul class="explore"><li><a href="https://wa.me/2347038636077" target="_blank" rel="noopener">WhatsApp: +234 703 863 6077</a></li><li><a href="mailto:zaccheauspublishing@gmail.com">zaccheauspublishing@gmail.com</a></li></ul></div>
+</div><div class="copy">© 2026 Zaccheaus Marketing &amp; Publishing Agency. All rights reserved.</div></div></footer>
+
+<a class="fab" href="https://wa.me/2347038636077?text=Hello%20Zaccheaus%20Agency%2C%20I%20would%20like%20to%20ask%20about%20my%20book." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+<script>
+var Q=["Is your manuscript fully written and revised?","Has anyone outside your family read your book and given honest feedback?","Has your book been professionally edited?","Has your book been proofread by a fresh pair of eyes?","Is your book formatted for print and eBook?","Does your cover clearly show your genre and stand out as a small thumbnail?","Do you have a plan to reach readers after publishing?"];
+var A={};var qz=document.getElementById('quiz');
+Q.forEach(function(t,i){var d=document.createElement('div');d.className='qi';d.innerHTML='<p>'+(i+1)+'. '+t+'</p><div class="opts"><button data-i="'+i+'" data-v="1">Yes</button><button data-i="'+i+'" data-v="0">No</button></div>';qz.appendChild(d)});
+qz.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var i=b.dataset.i;A[i]=+b.dataset.v;b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');upd()});
+function upd(){var n=Object.keys(A).length,yes=0;for(var k in A)yes+=A[k];
+document.getElementById('prog').textContent=n>=4?n+' answered':n+' of 4 required answered';
+document.getElementById('bar').style.width=Math.min(100,n/4*100)+'%';
+var r=document.getElementById('res');if(n<4){r.style.display='none';return}
+var msg,t;var p=yes/n;
+if(p>=.75){t='You are almost there!';msg='Your book is in good shape. The next step is a strong publishing setup and a marketing plan so readers can find it.'}
+else if(p>=.4){t='A good start, with gaps to close';msg='Some key steps are still missing. Editing, formatting, cover design or marketing support could make a big difference.'}
+else{t='Let’s build your foundation';msg='Your book needs a few important steps before it is ready. We can guide you from beta reading and editing through to publishing.'}
+r.innerHTML='<h3>'+t+'</h3><p>'+msg+'</p><p><b>You said yes to '+yes+' of '+n+' answered questions.</b></p><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/2347038636077?text=Hello%2C%20I%20took%20the%20book%20check%20and%20I%20need%20help%20with%20my%20book.">Talk to us on WhatsApp</a>';r.style.display='block'}
+(function(){document.documentElement.classList.add('js');
+var els=document.querySelectorAll('section h2,section .eyebrow,section .lead,.card,.steps li,.qi,.contact .tag,.contact .cta,.prog,footer h4,footer li,footer p,.copy');
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){var t=x.target;t.classList.add('in');io.unobserve(t);setTimeout(function(){t.style.transitionDelay='';t.classList.add('done')},1200)}})},{threshold:.1});
+els.forEach(function(e,i){e.classList.add('rv');e.style.transitionDelay=((i%4)*110)+'ms';io.observe(e)})})();
+(function(){var V=document.querySelectorAll('.view'),L=document.querySelectorAll('nav a[href^="#"]:not(.btn)');
+function show(){var h=decodeURIComponent(location.hash.slice(1))||'home',el=null,v=null;
+V.forEach(function(x){if(x.dataset.v===h)v=x});
+if(!v){el=document.getElementById(h);if(el)v=el.closest('.view')}
+if(!v){v=V[0]}
+V.forEach(function(x){x.classList.toggle('on',x===v)});
+L.forEach(function(a){a.classList.toggle('act',a.getAttribute('href')==='#'+v.dataset.v)});
+if(el&&el.id!==v.dataset.v){el.scrollIntoView()}else{window.scrollTo(0,0)}}
+window.addEventListener('hashchange',show);show()})();
+</script>
+</body>
+</html>
